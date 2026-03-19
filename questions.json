@@ -1,0 +1,296 @@
+{
+  "heading": "G9_Surds & Irrational Numbers",
+  "topics": [
+    {
+      "heading": "Surds & Irrational Numbers",
+      "questions": [
+{
+  "questionNo": 1,
+  "question": [
+    "Classify the following numbers as Rational or Irrational:<br><br>",
+    "a) ", {"root": {"value": "2"}}, " ___dropdown___ ",
+    "<br><br>",
+    "b) ", {"root": {"value": "5"}}, " ___dropdown___ ",
+    "<br><br>",
+    "c) 3.14 ___dropdown___ ",
+    "<br><br>",
+    "d) ", {"fraction": {"numerator": "22", "denominator": "7"}}, " ___dropdown___"
+  ],
+  "dropdown": [
+    ["Rational", "Irrational"],
+    ["Rational", "Irrational"],
+    ["Rational", "Irrational"],
+    ["Rational", "Irrational"]
+  ],
+  "correct": ["Irrational", "Irrational", "Rational", "Rational"]
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Classify the following numbers as Rational or Irrational based on their decimal expansion:<br><br>",
+    "a) 3.756756756... ___dropdown___",
+    "<br><br>",
+    "b) 2.2020020002... ___dropdown___"
+  ],
+  "dropdown": [
+    ["Rational", "Irrational"],
+    ["Rational", "Irrational"]
+  ],
+  "correct": ["Rational", "Irrational"]
+},
+{
+  "questionNo": 3,
+  "question": [
+    "Fill in the blanks:<br><br>",
+    "A surd is a square root of a _________ square.<br><br>"
+  ],
+  "options": ["perfect", "non-perfect"],
+  "answer": 1
+},
+{
+  "questionNo": 4,
+  "question": [
+    "Which of the following is an irrational number but not a surd?<br>"
+  ],
+  "options": [
+    {"root": {"value": "2"}},
+    [{"root": {"value": "10", "index": 3}}],
+    "2π",
+    {"root": {"value": "27"}}
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 5,
+  "question": [
+    "Express ", {"root": {"value": "50"}}, " as a mixed surd in its simplest form.<br>"
+  ],
+  "options": [
+    {"root": {"value": "2", "coeff": "4"}},
+    {"root": {"value": "2", "coeff": "3"}},
+    {"root": {"value": "2", "coeff": "5"}},
+    {"root": {"value": "2", "coeff": "9"}}
+  ],
+  "answer": 2
+}
+,
+{
+  "questionNo": 6,
+  "question": [
+    "Express 4", {"root": {"value": "5"}}, " as a pure surd (entire surd).<br><br>",
+    {"root": {"inputId": "input_0"}}
+  ],
+  "input": [""],
+  "answer": ["80"]
+},
+{
+  "questionNo": 7,
+  "question": [
+    "Rewrite the following expressions using a radical (root) sign:<br>",
+    "(Write your answers in the boxes given below)<br><br>",
+    "a) ", {"powerFrac": {"fixedBase": "11", "fixedNum": "1", "fixedDen": "2"}}, " = ", {"root": {"inputId": "input_0"}}, "<br><br>",
+    "b) ", {"powerFrac": {"fixedBase": "12", "fixedNum": "1", "fixedDen": "5"}}, " = ", {"root": {"inputId": "input_1", "indexInputId": "input_2"}}
+  ],
+  "input": ["", "", ""],
+  "answer": ["11", "5", "12"]
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Express the following in index form (as a number with a power):<br>",
+    "(Write your answers in the boxes given below)<br><br>",
+    "a) ", {"root": {"value": "12"}}, " = ", {"powerFrac": {"baseInputId": "input_0", "numInputId": "input_1", "denInputId": "input_2"}}, "<br><br>",
+    "b) ", {"root": {"value": "29", "index": 3}}, " = ", {"powerFrac": {"baseInputId": "input_3", "numInputId": "input_4", "denInputId": "input_5"}}
+  ],
+  "input": ["", "", "", "", "", ""],
+  "answer": ["12", "1", "2", "29", "1", "3"]
+},
+{
+  "questionNo": 9,
+  "question": [
+    "Fill in the blanks:<br><br>",
+    "The expression ", {"powerFrac": {"fixedBase": "27", "fixedNum": "1", "fixedDen": "3"}}, " is a ___dropdown___ number because it equals ___dropdown___, but the expression ",
+    {"powerFrac": {"fixedBase": "12", "fixedNum": "1", "fixedDen": "2"}}, " is a ___dropdown___ because its decimal expansion is infinite and non-recurring."
+  ],
+  "dropdown": [
+    ["rational", "irrational", "3"],
+    ["rational", "irrational", "3"],
+    ["rational", "irrational", "3"]
+  ],
+  "correct": ["rational", "3", "irrational"]
+},
+{
+  "questionNo": 10,
+  "question": [
+    "Find one irrational number between ", {"root": {"value": "5"}}, " and ", {"root": {"value": "7"}}, ".<br>",
+    "(take ", {"root": {"value": "5"}}, " = 2.236 and ", {"root": {"value": "7"}}, " = 2.646)<br>"
+  ],
+  "options": [
+    {"root": {"value": "6.25"}},
+    "2.50500500050000",
+    {"root": {"value": "4.41"}},
+    "2.505005000..."
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 11,
+  "question": [
+    "Find two different irrational numbers between the rational numbers 3/8 and 5/8.<br><br>",
+    "___dropdown___ ", "___dropdown___"
+  ],
+  "dropdown": [
+    ["0.610610061...", "0.390390039000", "0.390390039...", "0.610610061"],
+    ["0.610610061...", "0.390390039000", "0.390390039...", "0.610610061"]
+  ],
+  "correct": ["0.610610061...", "0.390390039..."],
+  "unorderedIndices": [0, 1]
+},
+{
+  "questionNo": 12,
+  "question": [
+    "Write two rational numbers that lie between ", {"root": {"value": "5"}}, " and ", {"root": {"value": "7"}}, ".<br>",
+    "(take ", {"root": {"value": "5"}}, " = 2.236... and ", {"root": {"value": "7"}}, " = 2.645...)<br><br>",
+  
+    "___dropdown___ ", "___dropdown___"
+  ],
+  "dropdown": [
+    ["2.543...", "2.5", "2.3̅", "2.678..."],
+    ["2.543...", "2.5", "2.3̅", "2.678..."]
+  ],
+  "correct": ["2.5", "2.3̅"],
+  "unorderedIndices": [0, 1]
+},
+{
+  "questionNo": 13,
+  "question": [
+    "Which is larger:<br><br>",
+    "5", {"root": {"value": "6"}}, " or 6", {"root": {"value": "5"}}, "?"
+  ],
+  "options": [
+    [{"root": {"value": "6", "coeff": "5"}}],
+    [{"root": {"value": "5", "coeff": "6"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 14,
+  "question": [
+    "Arrange the following in ascending order:<br><br>",
+    {"root": {"value": "5"}}, ", 2.5, 2<br><br>",
+
+    "___dropdown___ < ___dropdown___ < ___dropdown___"
+  ],
+  "dropdown": [
+    ["√5", "2.5", "2"],
+    ["√5", "2.5", "2"],
+    ["√5", "2.5", "2"]
+  ],
+  "correct": ["2", "√5", "2.5"]
+},
+{
+  "questionNo": 15,
+  "question": [
+    "State True or False:<br><br>",
+    "\"The division of two irrational numbers is always irrational.\""
+  ],
+  "options": ["True", "False"],
+  "answer": 1
+},
+{
+  "questionNo": 16,
+  "question": [
+    "Simplify:<br><br>",
+    "7", {"root": {"value": "3"}}, " + 3", {"root": {"value": "3"}}, " - 5", {"root": {"value": "3"}}, "<br><br>"
+  ],
+  "options": [
+    {"root": {"value": "3", "coeff": "5"}},
+    {"root": {"value": "3", "coeff": "6"}},
+    {"root": {"value": "3", "coeff": "7"}},
+    {"root": {"value": "3", "coeff": "4"}}
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 17,
+  "question": [
+    "The area of a square plot of land is 35 square metres. Determine if the side length of the plot is a rational or irrational number.<br><br>",
+    "(Hint: Area of a Square = (side)²)"
+  ],
+  "options": ["Rational", "Irrational"],
+  "answer": 1
+},
+{
+  "questionNo": 18,
+  "question": [
+    "Three students estimated the length of a room diagonal.<br>",
+    "Ken: ", {"root": {"value": "32"}}, " metres.<br><br>",
+    "Fin: 6 metres.<br><br>",
+    "Marsh: 4", {"root": {"value": "2"}}, " metres.<br><br>",
+    "Which two students have equal estimates, and who estimated the longest length?<br>",
+    "(take ", {"root": {"value": "32"}}, " = 5.657)<br>",
+    "(Let numbers 1, 2, and 3 represent Ken, Fin, and Marsh respectively. Fill the blank boxes below using these numbers)<br><br>",
+    "Equal Estimates: ___dropdown___ ___dropdown___<br><br>",
+    "The Longest Length: ___dropdown___"
+  ],
+  "dropdown": [
+    ["1", "2", "3"],
+    ["1", "2", "3"],
+    ["1", "2", "3"]
+  ],
+  "correct": ["1", "3", "2"],
+  "unorderedIndices": [0, 1]
+},
+{
+  "questionNo": 19,
+  "question": [
+    "Find two irrational numbers 'a' and 'b' such that their sum is a rational number.<br>",
+    "(", {"root": {"value": "5"}}, " = 2.236...)<br><br>",
+    "a = ___dropdown___          b = ___dropdown___"
+  ],
+  "dropdown": [
+    ["3 + √5", "3 + 5", "3 - √5", "3 - 5"],
+    ["3 + √5", "3 + 5", "3 - √5", "3 - 5"]
+  ],
+  "correct": ["3 + √5", "3 - √5"],
+  "unorderedIndices": [0, 1]
+},
+{
+  "questionNo": 20,
+  "question": [
+    "Which number does not belong in the group?<br><br>",
+    {"root": {"value": "64"}}, ", ", {"root": {"value": "15"}}, ", ", {"root": {"value": "25"}}, ", ", {"root": {"value": "81"}}, "<br><br>"
+  ],
+  "options": [
+    {"root": {"value": "64"}},
+    {"root": {"value": "15"}},
+    {"root": {"value": "25"}},
+    {"root": {"value": "81"}}
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 21,
+  "question": [
+    "State whether True or False:<br><br>",
+    {"root": {"value": "5"}}, " + ", {"root": {"value": "4"}}, " = ", {"root": {"value": "9"}}
+  ],
+  "options": ["True", "False"],
+  "answer": 1
+},
+{
+  "questionNo": 22,
+  "question": [
+    "A student claims:<br><br>",
+    "\"Because ", {"root": {"value": "16"}}, " is rational and ", {"root": {"value": "25"}}, " is rational, then ", {"root": {"value": "16"}}, " + ", {"root": {"value": "25"}}, " must be irrational.\"<br><br>",
+    "Is this reasoning correct?"
+  ],
+  "options": ["Yes", "No"],
+  "answer": 1
+}
+]
+
+
+    }
+  ]
+}
